@@ -6,13 +6,13 @@
 
 ---
 
-## 🗂️ Project Overview
+##  Project Overview
 
 This project presents an **interactive sales analytics dashboard** for **Adidas**, built using **Google Looker Studio / Power BI** on US retail transaction data covering **January 2020 – December 2021**. The dataset contains **9,648 records** across **50 US states**, **6 product lines**, **6 retailers**, and **3 sales methods**.
 
 ---
 
-## 📁 Dataset Description
+##  Dataset Description
 
 **File:** `Adidas.xlsx`
 
@@ -34,32 +34,32 @@ This project presents an **interactive sales analytics dashboard** for **Adidas*
 
 ---
 
-## ❓ Questions Solved / Business Problems Addressed
+##  Questions Solved / Business Problems Addressed
 
-### 📌 KPI & Summary Metrics
+###  KPI & Summary Metrics
 1. **What is the total sales revenue generated across all products and regions?**
-   > 💡 *Total Sales = $899.7M*
+   >  *Total Sales = $899.7M*
 
 2. **How many total units were sold?**
-   > 💡 *Units Sold = 2.5M*
+   >  *Units Sold = 2.5M*
 
 3. **What is the total operating profit?**
-   > 💡 *Operating Profit = $332.0M*
+   >  *Operating Profit = $332.0M*
 
 4. **What is the overall operating margin?**
-   > 💡 *Operating Margin = 4.08K (avg ~42.3%)*
+   >  *Operating Margin = 4.08K (avg ~42.3%)*
 
 5. **What is the total number of records in the dataset?**
-   > 💡 *Record Count = 9.6K*
+   >  *Record Count = 9.6K*
 
 ---
 
-### 📌 Product Analysis
+### Product Analysis
 6. **Which product generates the highest total sales revenue?**
-   > 💡 *Men's Street Footwear leads at $208.6M (593.3K units)*
+   >  *Men's Street Footwear leads at $208.6M (593.3K units)*
 
 7. **Which product generates the highest unit volume?**
-   > 💡 *Men's Street Footwear with 593.3K units sold*
+   > *Men's Street Footwear with 593.3K units sold*
 
 8. **How do all 6 product lines rank by Units Sold and Total Sales?**
 
@@ -74,9 +74,9 @@ This project presents an **interactive sales analytics dashboard** for **Adidas*
 
 ---
 
-### 📌 Regional & Geographic Analysis
+###  Regional & Geographic Analysis
 9. **Which US region contributes the most to total sales?**
-   > 💡 *West region leads at $269.9M (100% index), followed by Northeast at $186.1M (72.97%)*
+   >  *West region leads at $269.9M (100% index), followed by Northeast at $186.1M (72.97%)*
 
 10. **How do all 5 regions compare in terms of sales performance?**
 
@@ -96,9 +96,9 @@ This project presents an **interactive sales analytics dashboard** for **Adidas*
 
 ---
 
-### 📌 Retailer Analysis
+### Retailer Analysis
 13. **Which retail partner generates the most revenue for Adidas?**
-    > 💡 *West Gear leads at $243.0M, followed by Foot Locker at $219.9M*
+    >  *West Gear leads at $243.0M, followed by Foot Locker at $219.9M*
 
 14. **How do all 6 retailers rank by total sales?**
 
@@ -113,16 +113,16 @@ This project presents an **interactive sales analytics dashboard** for **Adidas*
 
 ---
 
-### 📌 Sales Channel Analysis
+### Sales Channel Analysis
 15. **Which sales method (channel) contributes the most to revenue?**
-    > 💡 *In-store leads at $356.4M, followed by Outlet at $295.6M and Online at $247.7M*
+    >  *In-store leads at $356.4M, followed by Outlet at $295.6M and Online at $247.7M*
 
 16. **Is online sales a significant channel compared to physical retail?**
     > Online accounts for ~27.5% of total sales — meaningful but trailing In-store and Outlet
 
 ---
 
-### 📌 Interactive Filtering
+###  Interactive Filtering
 17. **How does performance change when filtered by a specific Product?**
     > Interactive **Product filter** dynamically updates all KPIs and charts
 
@@ -134,7 +134,7 @@ This project presents an **interactive sales analytics dashboard** for **Adidas*
 
 ---
 
-## 📊 Dashboard Visuals
+##  Dashboard Visuals
 
 | Visual | Type | Insight |
 |---|---|---|
@@ -147,7 +147,7 @@ This project presents an **interactive sales analytics dashboard** for **Adidas*
 
 ---
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - **Google Looker Studio / Power BI** — Dashboard creation & visualization
 - **Data Range:** January 2020 – December 2021 (9,648 transactions)
@@ -158,7 +158,7 @@ This project presents an **interactive sales analytics dashboard** for **Adidas*
 
 ---
 
-## 🚀 How to Use
+##  How to Use
 
 1. **Clone this repository**
    ```bash
@@ -179,7 +179,7 @@ This project presents an **interactive sales analytics dashboard** for **Adidas*
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```
 adidas-sales-dashboard/
@@ -191,24 +191,20 @@ adidas-sales-dashboard/
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 
-- 👟 **$899.7M total revenue** with **$332M operating profit** (~37% margin)
-- 🥇 **Men's Street Footwear** is the #1 product by both units and revenue
-- 🌎 **West region** dominates with 100% index; Midwest is the weakest at 56.96%
-- 🏪 **West Gear** is the top retail partner, nearly matching Walmart + Amazon combined
-- 🛒 **In-store** remains the strongest channel at $356M vs Online at $248M
-- 📅 **2-year dataset** (2020–2021) enables year-over-year trend comparison
+-  **$899.7M total revenue** with **$332M operating profit** (~37% margin)
+-  **Men's Street Footwear** is the #1 product by both units and revenue
+-  **West region** dominates with 100% index; Midwest is the weakest at 56.96%
+-  **West Gear** is the top retail partner, nearly matching Walmart + Amazon combined
+- **In-store** remains the strongest channel at $356M vs Online at $248M
+- **2-year dataset** (2020–2021) enables year-over-year trend comparison
 
 ---
 
-## 🤝 Contributing
-
+## Contributing
 Feel free to fork this project, raise issues, or submit pull requests for improvements!
 
 ---
 
-## 📄 License
 
-This project is open-source and available under the [MIT License](LICENSE).
-  
